@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<title>Roberto y Nicole · Nuestra boda</title>
+<meta name="description" content="¡Nos casamos! · Sábado 20 de febrero de 2027, 5:00 p. m. · Hotel Crown Aeropuerto">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PA">
+<meta property="og:url" content="https://jadeinkinvitacionesdigitales-source.github.io/boda-roberto-nicole/">
+<meta property="og:title" content="Roberto y Nicole · Nuestra boda">
+<meta property="og:description" content="¡Nos casamos! · Sábado 20 de febrero de 2027, 5:00 p. m. · Hotel Crown Aeropuerto">
+<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/boda-roberto-nicole/img/vista-previa.jpg">
+<meta property="og:image:secure_url" content="https://jadeinkinvitacionesdigitales-source.github.io/boda-roberto-nicole/img/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Roberto y Nicole, nuestra boda, 20 de febrero de 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jadeinkinvitacionesdigitales-source.github.io/boda-roberto-nicole/img/vista-previa.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="theme-color" content="#f8ebe9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Imperial+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css?v=14">
+</head>
+<body class="bloqueado">
+
+<div id="intro" role="dialog" aria-label="Abrir invitación">
+  <video id="sobre" src="media/sobre.mp4" poster="img/sobre.jpg" preload="auto" muted playsinline></video>
+  <button id="abrir" type="button" aria-label="Abrir la invitación de Roberto y Nicole">
+    <span class="intro-nombres">Roberto <i>&amp;</i> Nicole</span>
+    <span class="intro-toca">Toca el sello para abrir</span>
+    <span class="aro" aria-hidden="true"></span>
+  </button>
+</div>
+
+<button id="boton-musica" class="musica" type="button" aria-label="Pausar o reproducir música" hidden><span>♫</span></button>
+<div class="progreso" aria-hidden="true"><i></i></div>
+
+<main>
+
+  <header class="portada">
+    <img class="fondo-portada" src="img/portada.jpg" alt="Roberto y Nicole abrazados frente al mar">
+    <img class="esquina izq" src="img/esquina-i.webp" alt="">
+    <img class="esquina der" src="img/esquina-d.webp" alt="">
+    <h1 class="casamos" aria-label="¡Nos casamos!">¡Nos casamos!</h1>
+    <i class="ola abajo" style="--c:var(--rosa)" aria-hidden="true"></i>
+    <div class="portada-pie">
+      <p class="nombres">Roberto <span>y</span> Nicole</p>
+      <p class="portada-fecha">20 · 02 · 2027</p>
+      <span class="desliza" aria-hidden="true">Desliza ↓</span>
+    </div>
+  </header>
+
+  <section class="bendicion">
+    <div class="centro revela">
+      <p class="adorno" aria-hidden="true">✿</p>
+      <p class="verso">Dios ha unido nuestros caminos y ahora queremos sellar nuestro amor bajo Su bendición. Acompáñennos en este día sagrado.</p>
+    </div>
+  </section>
+
+  <section class="pase revela" id="pase" hidden>
+    <div class="boleto">
+      <p class="script chico" id="paseNombre"></p>
+      <p class="pase-pre">Hemos reservado</p>
+      <p class="pase-num" id="paseNum">2</p>
+      <p class="pase-post" id="pasePost">puestos para ti</p>
+      <a class="enlace" href="#confirmar">Confirmar mi asistencia</a>
+    </div>
+  </section>
+
+  <figure class="foto-grande" tabindex="0" role="button" aria-label="Ver la foto completa">
+    <img class="principal" src="img/beso.jpg" alt="Roberto besa a Nicole frente a los rascacielos de Shanghái" style="object-position:50% 60%" loading="lazy">
+    <i class="ola arriba" style="--c:var(--rosa)" aria-hidden="true"></i>
+    <i class="ola abajo" style="--c:var(--crema)" aria-hidden="true"></i>
+  </figure>
+
+  <section class="fecha">
+    <img class="guirnalda izq" src="img/guirnalda.webp" alt="" loading="lazy">
+    <img class="guirnalda der" src="img/guirnalda.webp" alt="" loading="lazy">
+    <div class="centro revela">
+      <h2>Guarda la fecha</h2>
+      <p class="texto" id="raspaAyuda" hidden>Raspa con tu dedo para descubrirla</p>
+      <div class="raspa" id="raspa">
+        <div class="fecha-grande" role="img" aria-label="Sábado 20 de febrero de 2027">
+          <p>Febrero</p>
+          <div><span>Sábado</span><b>20</b><span>2027</span></div>
+        </div>
+      </div>
+      <button class="enlace" id="revelar" type="button" hidden>Mostrar la fecha</button>
+      <p class="script chico">faltan</p>
+      <div class="conteo" role="timer" aria-label="Tiempo que falta para la boda">
+        <div><b data-c="d">0</b><small>Días</small></div>
+        <div><b data-c="h">0</b><small>Horas</small></div>
+        <div><b data-c="m">0</b><small>Min</small></div>
+        <div><b data-c="s">0</b><small>Seg</small></div>
+      </div>
+      <a class="boton contorno" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Boda%20de%20Roberto%20y%20Nicole&amp;dates=20270220T220000Z/20270221T040000Z&amp;location=Hotel%20Crown%20Aeropuerto">Agendar en mi calendario</a>
+    </div>
+  </section>
+
+  <figure class="foto-grande" tabindex="0" role="button" aria-label="Ver la foto completa">
+    <img class="principal" src="img/caminando.jpg" alt="Roberto y Nicole caminando de la mano en Shanghái" style="object-position:38% 50%" loading="lazy">
+    <i class="ola arriba" style="--c:var(--crema)" aria-hidden="true"></i>
+    <i class="ola abajo" style="--c:var(--rosa)" aria-hidden="true"></i>
+  </figure>
+
+  <section class="lugar-sec">
+    <div class="centro revela">
+      <img class="anillos" src="img/anillos.webp" alt="Argollas de matrimonio" loading="lazy">
+      <h2>Ceremonia y Fiesta</h2>
+      <ol class="horario">
+        <li><b>5:00 p. m.</b><span>Comenzamos</span></li>
+        <li><b>11:00 p. m.</b><span>Cerramos la fiesta</span></li>
+      </ol>
+      <p class="lugar">Hotel Crown Aeropuerto</p>
+      <a class="boton" target="_blank" rel="noopener" href="https://www.google.com/maps?q=9.26368236541748,-80.06478118896484&amp;z=17&amp;hl=es">Cómo llegar</a>
+    </div>
+  </section>
+
+  <figure class="foto-grande" tabindex="0" role="button" aria-label="Ver la foto completa">
+    <img class="principal" src="img/civil.jpg" alt="Roberto y Nicole en su boda civil" style="object-position:50% 50%" loading="lazy">
+    <i class="ola arriba" style="--c:var(--rosa)" aria-hidden="true"></i>
+    <i class="ola abajo" style="--c:var(--crema)" aria-hidden="true"></i>
+  </figure>
+
+  <section class="vestir">
+    <div class="centro revela">
+      <img class="pareja" src="img/pareja.webp" alt="Pareja vestida de gala" loading="lazy">
+      <h2>Dress Code</h2>
+      <p class="etiqueta">Formal</p>
+      <p class="texto">Prohibido usar <strong>blanco y negro</strong></p>
+      <ul class="paleta" aria-label="Colores no permitidos">
+        <li><button type="button" style="--c:#fff" aria-label="Blanco, no permitido"></button>Blanco</li>
+        <li><button type="button" style="--c:#161616" aria-label="Negro, no permitido"></button>Negro</li>
+      </ul>
+    </div>
+  </section>
+
+  <figure class="foto-grande entera" tabindex="0" role="button" aria-label="Ver la foto completa">
+    <img class="fondo" src="img/cena.jpg" alt="" loading="lazy">
+    <img class="principal" src="img/cena.jpg" alt="Roberto y Nicole en una cena" style="object-position:50% 50%" loading="lazy">
+    <i class="ola arriba" style="--c:var(--crema)" aria-hidden="true"></i>
+    <i class="ola abajo" style="--c:var(--crema)" aria-hidden="true"></i>
+  </figure>
+
+  <section class="regalos">
+    <img class="esquina der" src="img/esquina-d.webp" alt="" loading="lazy">
+    <div class="centro revela">
+      <button type="button" class="sobres" id="sobres" aria-label="Lluvia de sobres"><img src="img/sobres.webp" alt="" loading="lazy"></button>
+      <h2>Obsequios</h2>
+      <p class="texto">El mejor regalo es contar con tu presencia. Si deseas bendecirnos con un detalle adicional, les agradecemos a través de <strong>lluvia de sobres</strong>.</p>
+    </div>
+  </section>
+
+  <section class="galeria">
+    <div class="centro revela">
+      <img class="camara" src="img/camara.webp" alt="" loading="lazy">
+      <h2>Galería de Fotos</h2>
+      <p class="texto">Queremos ver nuestra boda a través de tus ojos, comparte la magia de nuestro gran día en el siguiente enlace.</p>
+      <a class="boton" id="btnDrive" target="_blank" rel="noopener" hidden>⬆ Sube tus fotos</a>
+      <a class="qr" id="qrDrive" target="_blank" rel="noopener" hidden><img src="img/qr-drive.png" alt="Código QR para subir fotos" loading="lazy"><span>Escanea el código</span></a>
+    </div>
+  </section>
+
+  <section class="musica-sec">
+    <div class="centro revela">
+      <h2>¿Bailamos?</h2>
+      <p class="texto">¿Qué canción no puede faltar esa noche?</p>
+      <form class="formulario" id="playlist" novalidate>
+        <label for="cancion">Canción y artista</label>
+        <input id="cancion" maxlength="120" autocomplete="off">
+        <p class="aviso" id="cancionAviso" role="status"></p>
+        <button class="boton contorno" type="submit">Sugerir canción</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="confirmar" id="confirmar">
+    <div class="centro revela">
+      <h2>Confirma tu asistencia</h2>
+      <p class="texto">Será un honor contar con tu presencia.</p>
+      <p class="reservados" id="reservados" hidden></p>
+      <form class="formulario" id="rsvp" novalidate>
+        <label for="rNombre">Nombre y apellido</label>
+        <input id="rNombre" maxlength="100" autocomplete="name">
+        <fieldset>
+          <legend>¿Podrás asistir?</legend>
+          <label><input type="radio" name="va" value="si"> <span>Sí, asistiré</span></label>
+          <label><input type="radio" name="va" value="no"> <span>No podré</span></label>
+        </fieldset>
+        <div id="cajaPax">
+          <label for="rPax">Cantidad de puestos</label>
+          <input id="rPax" type="number" min="1" max="10" value="1" inputmode="numeric">
+        </div>
+        <label for="rMensaje">Mensaje para los novios</label>
+        <textarea id="rMensaje" rows="3" maxlength="500"></textarea>
+        <p class="aviso" id="rErr" role="status"></p>
+        <button class="boton" type="submit">Confirmar</button>
+      </form>
+    </div>
+  </section>
+
+  <figure class="foto-grande entera" tabindex="0" role="button" aria-label="Ver la foto completa">
+    <img class="fondo" src="img/pollera-alta.jpg" alt="" loading="lazy">
+    <img class="principal" src="img/pollera-alta.jpg" alt="Nicole de pollera y Roberto con sombrero" style="object-position:50% 50%" loading="lazy">
+    <i class="ola arriba" style="--c:var(--rosa2)" aria-hidden="true"></i>
+    <i class="ola abajo" style="--c:var(--rosa)" aria-hidden="true"></i>
+  </figure>
+
+  <footer class="cierre">
+    <div class="centro revela">
+      <p class="texto">Gracias por ser parte de nuestra historia.</p>
+      <p class="nombres">¡Te esperamos!</p>
+      <p class="etiqueta">20 · 02 · 2027</p>
+    </div>
+    <img class="ramo" src="img/ramo.webp" alt="" loading="lazy">
+  </footer>
+
+</main>
+
+<canvas id="petalos" aria-hidden="true"></canvas>
+
+<dialog id="visor" aria-label="Foto ampliada">
+  <img alt="">
+  <button type="button" aria-label="Cerrar">✕</button>
+</dialog>
+
+<script src="config.js?v=2"></script>
+<script src="js/efectos.js?v=3"></script>
+<script src="js/app.js?v=4"></script>
+</body>
+</html>
